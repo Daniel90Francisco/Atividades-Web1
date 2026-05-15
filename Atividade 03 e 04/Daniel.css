@@ -1,0 +1,288 @@
+.fundo {
+    margin: 0;
+    height: 100vh;
+    background-color: blue;
+    background-image: linear-gradient(to top, rgb(35, 129, 252), rgb(168, 239, 248));
+}
+
+/* Cap1 está em folha2 */
+.cap1 {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  position: absolute;
+  left: 750px;
+  top: 430px;
+}
+
+/* Cap2 está em folha4 */
+.cap2 {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  position: absolute;
+  left: 150px;
+  top: 450px;
+}
+
+/* Cap3 está em folha1 */
+
+.cap3 {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  position: absolute;
+  left: 450px;
+  top: 430px;
+}
+
+/* Cap4 está em folha3 */
+
+.cap4 {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  position: absolute;
+  left: 1070px;
+  top: 470px;
+}
+
+.Ondas {
+    width: 100%;       
+    height: auto;
+    position: fixed;  
+    bottom: -20px; 
+    z-index: 1;        
+}
+
+@keyframes brilho {
+  0% {
+    box-shadow: 
+      0 0 30px rgba(255, 255, 0, 0.6),
+      0 0 60px rgba(255, 200, 0, 0.4);
+  }
+
+  50% {
+    box-shadow: 
+      0 0 60px rgba(255, 255, 0, 1),
+      0 0 120px rgba(255, 200, 0, 0.8),
+      0 0 180px rgba(255, 150, 0, 0.6);
+  }
+
+  100% {
+    box-shadow: 
+      0 0 30px rgba(255, 255, 0, 0.6),
+      0 0 60px rgba(255, 200, 0, 0.4);
+  }
+}
+
+.sol {
+  width: 100px;
+  height: 100px;
+  left: 350px;
+  background-color: yellow;
+  border-radius: 100%;
+  position: absolute;
+  animation-name: brilho;
+  animation-duration: 6s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes cloud {
+  0%{left: 850px; top: 0px}
+  25%{left: 860px; top: 0px}
+  50%{left: 850px; top: 5px}
+  75%{left: 840px; top: 5px}
+  100%{left: 850px; top: 0px}
+}
+
+.nuvem {
+  width: 200px;
+  height: 200px;
+  left: 850px;
+  top: 0px;
+  position: absolute;
+  z-index: 2;
+  animation: cloud;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes cloud2 {
+  0%{left: 50px; top: 0px}
+  25%{left: 40px; top: 0px}
+  50%{left: 50px; top: 5px}
+  75%{left: 60px; top: 5px}
+  100%{left: 50px; top: 0px}
+}
+
+.nuvem2 {
+  width: 200px;
+  height: 200px;
+  left: 50px;
+  top: 0px;
+  position: absolute;
+  z-index: 2;
+  animation: cloud2;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes cloud3 {
+  0%{left: 550px; top: 0px}
+  25%{left: 530px; top: 0px}
+  50%{left: 555px; top: 5px}
+  75%{left: 545px; top: 5px}
+  100%{left: 550px; top: 0px}
+}
+
+.nuvem3 {
+  width: 200px;
+  height: 200px;
+  left: 550px;
+  top: 0px;
+  position: absolute;
+  z-index: 2;
+  animation: cloud3;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes cloud4 {
+  0%{left: 1150px; top: 0px}
+  25%{left: 1190px; top: 0px}
+  50%{left: 1175px; top: 5px}
+  75%{left: 1125px; top: 5px}
+  100%{left: 1150px; top: 0px}
+}
+
+.nuvem4 {
+  width: 200px;
+  height: 200px;
+  left: 1150px;
+  top: 0px;
+  position: absolute;
+  z-index: 2;
+  animation: cloud4;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+}
+
+.tronco {
+  width: 50px;
+  height: 120px;
+  left: 500px;
+  top: 530px;
+  background-color: brown;
+  position: absolute;
+  z-index: 2;
+}
+
+.tronco2 {
+  width: 50px;
+  height: 120px;
+  left: 200px;
+  top: 570px;
+  background-color: brown;
+  position: absolute;
+  z-index: 2;
+}
+
+.tronco3 {
+  width: 50px;
+  height: 120px;
+  left: 800px;
+  top: 550px;
+  background-color: brown;
+  position: absolute;
+  z-index: 2;
+}
+
+.tronco4 {
+  width: 50px;
+  height: 120px;
+  left: 1100px;
+  top: 600px;
+  background-color: brown;
+  position: absolute;
+  z-index: 2;
+}
+
+@keyframes LV {
+  0%{left: 400px; top: 350px}
+  25%{left: 395px; top: 350px}
+  50%{left: 400px; top: 350px}
+  75%{left: 395px; top: 350px}
+  100%{left: 400px; top: 350px}
+}
+
+.folhas1 {
+  width: 250px;
+  height: 250px;
+  left: 400px;
+  top: 350px;
+  position: absolute;
+  z-index: 3;
+  animation: LV;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+} 
+
+@keyframes LV2 {
+  0%{left: 700px; top: 375px}
+  25%{left: 705px; top: 375px}
+  50%{left: 700px; top: 375px}
+  75%{left: 705px; top: 375px}
+  100%{left: 700px; top: 375px}
+}
+
+.folhas2 {
+  width: 250px;
+  height: 250px;
+  left: 700px;
+  top: 375px;
+  position: absolute;
+  z-index: 3;
+  animation: LV2;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+} 
+
+@keyframes LV3 {
+  0%{left: 1000px; top: 430px}
+  25%{left: 995px; top: 430px}
+  50%{left: 1000px; top: 430px}
+  75%{left: 995px; top: 430px}
+  100%{left: 1000px; top: 430px}
+}
+
+.folhas3 {
+  width: 250px;
+  height: 250px;
+  left: 1000px;
+  top: 430px;
+  position: absolute;
+  z-index: 3;
+  animation: LV3;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+} 
+
+@keyframes LV4 {
+  0%{left: 100px; top: 400px}
+  25%{left: 105px; top: 400px}
+  50%{left: 100px; top: 400px}
+  75%{left: 105px; top: 400px}
+  100%{left: 100px; top: 400px}
+}
+
+.folhas4 {
+  width: 250px;
+  height: 250px;
+  left: 100px;
+  top: 400px;
+  position: absolute;
+  z-index: 3;animation: LV4;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+} 
